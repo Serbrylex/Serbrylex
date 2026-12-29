@@ -52,13 +52,6 @@ Software engineer based in Mexico City building scalable web applications and ex
 
 ---
 
-### 📊 GitHub Stats
-
-![Serbrylex's GitHub stats](https://github-readme-stats.vercel.app/api?username=serbrylex&show_icons=true&theme=dracula)
-![Serbrylex's top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=serbrylex&layout=compact&theme=dracula)
-
----
-
 <details>
   <summary><h3>👨‍💻 About my journey</h3></summary>
   <br />
@@ -66,6 +59,5 @@ Software engineer based in Mexico City building scalable web applications and ex
   <br /><br />
   Currently, I'm studying Physics at the National Autonomous University of Mexico (UNAM), combining first-principles thinking and mathematical modeling with production software engineering.
 </details>
-```[cite: 4]
 
-Cuando subas el repositorio de **BL Cam** a GitHub, solo cambia su línea en `Featured Projects` para agregarle el link igual que a los otros dos.
+
