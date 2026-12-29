@@ -1,56 +1,71 @@
-# 🏄‍♂️ Sergio Bryan
+# 🏄‍♂️ Sergio Bryan (Serbrylex)
 
-**`Digital Craftsman (Developer/Blockchain Enthusiast/Eternal Student)`**
+**`Full Stack Engineer · Physics Student @ UNAM · Builder`**
 
-I'm a young man in my 20s who uses technology to shape the world.
-I'm a person fascinated by the infinite human potential, who seeks to surrender to the limit to achieve its goal.
+Software engineer based in Mexico City building scalable web applications and exploring the intersection of **computer science, physics, and data**.
 
-### My website: http://serbrylex.com/
+- 🌐 **Website:** [serbrylex.com](https://serbrylex.com)
+- 💼 **LinkedIn:** [linkedin.com/in/sergio-bryan-madrid](https://linkedin.com/in/sergio-bryan-madrid)
+- 📫 **Email:** sbryanmadridn@gmail.com
 
 ---
 
-### 🧰 Languages
+### 🚀 Featured Projects
 
-<img align="left" alt="typescript" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" />
-<img align="left" alt="javascript" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" />
-<img align="left" alt="python" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />
-<img align="left" alt="solidity" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/solidity/solidity-original.svg" />
-<img align="left" alt="cplusplus" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" />                            
+- **[Aspera Learn](http://asperalearn.com)** — Full-stack study platform integrating Obsidian notes, spaced-repetition quizzes, and exam simulations *(Next.js, React, PostgreSQL, AWS, Vercel)*.
+- **[2D Elastic Collision Physics Simulator](https://github.com/Serbrylex/elastic-collisions)** — Vector-based 2D collision detection and real-time motion tracking developed at UNAM *(Processing)*.
+- **Astrophysical Data Visualization: BL Cam** — Orbital mechanics and pulsation pattern analysis for an SX Phoenicis-type binary star system *(Python, Matplotlib, Pandas)*.
 
+---
 
-<br />
-<br />
+### 🧰 Tech Stack
 
-#
+**Languages**
 
-### 🧰 Tools
-<img align="left" alt="nextjs" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" />
-<img align="left" alt="Java" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" >    
-<img align="left" alt="nextjs" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" />
-<img align="left" alt="redux" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" />
-<img align="left" alt="jest" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" />
-<img align="left" alt="django" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" />
-<img align="left" alt="selenium" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/selenium/selenium-original.svg" />
+<p align="left">
+  <img alt="TypeScript" width="32px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" />
+  <img alt="JavaScript" width="32px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" />
+  <img alt="Python" width="32px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />
+  <img alt="Go" width="32px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" />
+</p>
 
+**Frontend, Backend & Infrastructure**
 
-<br />
-<br />
+<p align="left">
+  <img alt="React" width="32px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" />
+  <img alt="Next.js" width="32px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" />
+  <img alt="Tailwind CSS" width="32px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" />
+  <img alt="PostgreSQL" width="32px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" />
+  <img alt="MongoDB" width="32px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" />
+  <img alt="Docker" width="32px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" />
+  <img alt="AWS" width="32px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" />
+  <img alt="Git" width="32px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
+</p>
 
-#
+**Scientific Computing & Data**
 
+<p align="left">
+  <img alt="Pandas" width="32px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" />
+  <img alt="Matplotlib" width="32px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" />
+  <img alt="Processing" width="32px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/processing/processing-original.svg" />
+</p>
 
-### 📊 Stats
+---
+
+### 📊 GitHub Stats
 
 ![Serbrylex's GitHub stats](https://github-readme-stats.vercel.app/api?username=serbrylex&show_icons=true&theme=dracula)
+![Serbrylex's top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=serbrylex&layout=compact&theme=dracula)
 
-![Serbrylex's Github languages](https://github-readme-stats.vercel.app/api/top-langs/?username=serbrylex&layout=compact&theme=dracula)
-
-#
+---
 
 <details>
- <summary><h3>👨‍💻 Serbrylex's Coding Journey</h3></summary>
-My first toutch with programming was while I was at the highschool, I studied programming in CBTis # 111 where i learned pseudocode, the C++ basics, Java and something about mobile apps with Android Studio and with a friend i learn a little bit about Kotlin, by my own I learned the web development basics.
-When I finished high school I had to work and saving a little money I bought an annual subscription at Platzi, that's where I improved exponentially. I learned HTML, CSS, JavaScript, React, Python, Django.
-I learn every day and even today I know more about frontend in the near future, I plan to be completely fullstack. My goal is to pay for the university with the money that I will save working as a software developer, I will enter the University of the Caribbean in the Bachelor's Degree: Data Engineering and Organizational Intelligence, because in their study plan they have economics, some physics, mathematics and a lot of programming. As long as I study there, I hope to get a scholarship to study in the United States and when I finish university I plan to live there and work in the space dream.
+  <summary><h3>👨‍💻 About my journey</h3></summary>
+  <br />
+  I started coding in high school at CBTis #111 (C++, Java, Android Studio, and web fundamentals), then went deep into modern web development and backend systems. Over the past few years, I've worked as a Full Stack Engineer building production platforms—scaling Control Suite to 100+ food franchises (including McDonald's), introducing CI/CD pipelines, and delivering client projects across the US and Mexico.
+  <br /><br />
+  Currently, I'm studying Physics at the National Autonomous University of Mexico (UNAM), combining first-principles thinking and mathematical modeling with production software engineering.
+</details>
+```[cite: 4]
 
-[website]: https://serbrylex.com
+Cuando subas el repositorio de **BL Cam** a GitHub, solo cambia su línea en `Featured Projects` para agregarle el link igual que a los otros dos.
